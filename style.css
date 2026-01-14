@@ -1,0 +1,150 @@
+/* ------------------------------
+   GLOBAL
+--------------------------------*/
+body {
+    font-family: Arial, sans-serif;
+    color: #5b4a6e;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+.header {
+    border: 1px solid #e6d8f2;
+    padding: 20px;
+}
+
+.logo {
+    float: left;
+    margin: 0;  
+}
+
+.menu {
+    float: right;
+    list-style: none;
+    margin: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin-left: 20px;
+    color: #7a5fa0;
+}
+
+.menu li a:hover {
+    color: #bfa86a;
+}
+
+/* Menghapus float agar header menyesuaikan tinggi */
+.header::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ------------------------------
+   BANNER
+--------------------------------*/
+.banner {
+    background-color: linear-gradient(135deg, #f1e9f8, #faf4df); 
+    height: 200px;
+    margin: 20px 0;
+    border: 2px solid #e6d8f2;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.banner h2 {
+    color: #6f558f;
+}
+
+.banner p {
+    color: #8a77a6;
+}
+
+/* ------------------------------
+   SIDEBAR
+--------------------------------*/
+.sidebar {
+    width: 20%;
+    float: left;
+    border: 1px solid #e6d8f2;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.sidebar h3 {
+    color: #7a5fa0;
+}
+
+/* ------------------------------
+   CONTENT / PRODUK
+--------------------------------*/
+.content {
+    width: 75%;
+    float: right;
+}
+.product {
+    width: 22%;
+    float: left;
+    margin-right: 4%;
+    border: 1px solid #eadff3;
+    padding: 15px;
+    box-sizing: border-box;
+}
+/* Hilangkan margin pada produk terakhir */
+.product:nth-child(4n) {
+    margin-right: 0;
+}
+.product:hover {
+    box-shadow: 0 0 10px rgba(122, 95, 160, 0.15); /*memberi bayangan pada box produk*/
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+.product img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #6f6282;
+}
+
+.product h4 {
+    color: #7a5fa0;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.footer {
+    clear: both;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4eef9;
+    text-align: center;
+    border: 1px solid #e6d8f2;
+}
+
+/* ------------------------------
+   BUTTON
+--------------------------------*/
+
+.btn {
+    display: block;
+    margin-top: 10px;
+    padding: 8px;
+    background-color: #cbb7dd;
+    color: #5b4a6e;
+    text-align: center;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #efe3b5;
+    color: #5b4a6e;
+}
+
